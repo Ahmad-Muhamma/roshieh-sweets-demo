@@ -12,7 +12,7 @@
 .notice{background:var(--wine);color:#f3e2c7;text-align:center;padding:8px 14px;font-size:13px}
 header{position:sticky;top:0;z-index:50;background:rgba(251,246,238,.96);backdrop-filter:blur(8px);border-bottom:1px solid #ead9bd}
 .bar{max-width:1180px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:12px 18px;gap:12px}
-.logo{display:flex;align-items:center;gap:12px}.mark{width:52px;height:52px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#8a2438,var(--wine));color:#e9c87e;display:grid;place-items:center;font-size:26px;font-weight:800;border:2px solid var(--gold)}
+.logo{display:flex;align-items:center;gap:12px}.mark{width:56px;height:56px;border-radius:50%;object-fit:cover;display:block;border:2px solid var(--gold);background:#f7ecd7;box-shadow:0 4px 14px rgba(90,20,35,.18)}
 .logo b{font-size:22px;color:var(--wine);display:block;line-height:1.2}.logo small{color:#9a7a3a;letter-spacing:2px;font-size:11px}
 .burger{width:48px;height:48px;border-radius:14px;border:1px solid #e2cfa8;background:#fff;font-size:22px;cursor:pointer}
 nav{display:none;max-width:1180px;margin:auto;padding:0 18px 16px}nav.open{display:grid;gap:6px}nav a{color:var(--wine);text-decoration:none;font-weight:700;padding:10px 14px;border-radius:12px;background:#fff;border:1px solid #f0e2c8;text-align:center}
@@ -50,9 +50,9 @@ footer{background:#2b0810;color:#e8d5ae;text-align:center;padding:44px 18px}
 </style></head><body>
 <div class="notice">عينة تصوّر — موقع تجريبي لحلواني روشيه، والصور توضيحية وتُستبدل بصوركم الحقيقية عند الاتفاق</div>
 <header><div class="bar">
-<div class="logo"><div class="mark">ر</div><div><b>حلواني روشيه</b><small>ROSHIEH SWEETS</small></div></div>
+<div class="logo"><img class="mark" src="assets/logo.png" alt="لوجو حلواني روشيه"><div><b>حلواني روشيه</b><small>ROSHIEH SWEETS</small></div></div>
 <button class="burger" id="burger" aria-label="القائمة" aria-expanded="false">☰</button></div>
-<nav id="nav"><a href="#cats">تشكيلتنا</a><a href="#box">بوكس الهدايا</a><a href="#order">اطلب الآن</a><a href="#visit">زورنا</a><a href="#faq">أسئلة شائعة</a></nav></header>
+<nav id="nav"><div style="display:flex;justify-content:center;padding:4px 0 8px"><img class="mark" src="assets/logo.png" alt="لوجو حلواني روشيه" style="width:64px;height:64px"></div><a href="#cats">تشكيلتنا</a><a href="#box">بوكس الهدايا</a><a href="#order">اطلب الآن</a><a href="#visit">زورنا</a><a href="#faq">أسئلة شائعة</a></nav></header>
 <div class="hero">
 <div class="slide on" style="background-image:url(assets/box.webp)"></div>
 <div class="slide" style="background-image:url(assets/torte.webp)"></div>
@@ -90,7 +90,7 @@ footer{background:#2b0810;color:#e8d5ae;text-align:center;padding:44px 18px}
 <details><summary>فيه دليفري؟</summary><p>الدليفري متاح كما هو معلن، وتُؤكَّد المناطق والمواعيد عند تأكيد الطلب على واتساب.</p></details>
 <details><summary>أطلب تورتة مناسبة قبلها بإد إيه؟</summary><p>كلما كان الطلب أبكر كان التجهيز أدق، خصوصًا في المواسم. اسألنا على واتساب عن أقرب موعد متاح.</p></details>
 </section>
-<footer><div class="mark" style="margin:0 auto 12px">ر</div><b>حلواني روشيه</b><p>إخناواي الزلاقة، طنطا · يوميًا 12 ظهرًا – 2 فجرًا</p><p class="note" style="color:#bfa77e">عينة تصوّر — الصور التوضيحية تُستبدل ببيانات روشيه الحقيقية عند الاتفاق</p></footer>
+<footer><img class="mark" src="assets/logo.png" alt="لوجو حلواني روشيه" style="margin:0 auto 12px;width:72px;height:72px"><b>حلواني روشيه</b><p>إخناواي الزلاقة، طنطا · يوميًا 12 ظهرًا – 2 فجرًا</p><p class="note" style="color:#bfa77e">عينة تصوّر — الصور التوضيحية تُستبدل ببيانات روشيه الحقيقية عند الاتفاق</p></footer>
 <a class="wa" href="https://wa.me/201016610345" aria-label="واتساب"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2z"/></svg></a>
 <div class="lb" id="lb"><img id="lbimg" alt=""></div>
 <script>
