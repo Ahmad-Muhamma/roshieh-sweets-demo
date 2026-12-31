@@ -9,7 +9,7 @@
 @font-face{font-family:Rubik;src:url(assets/fonts/rubik-400.woff2) format('woff2');font-weight:400}@font-face{font-family:Rubik;src:url(assets/fonts/rubik-500.woff2) format('woff2');font-weight:500}@font-face{font-family:Rubik;src:url(assets/fonts/rubik-700.woff2) format('woff2');font-weight:700}@font-face{font-family:Rubik;src:url(assets/fonts/rubik-800.woff2) format('woff2');font-weight:800}
 *{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}body{font-family:Rubik,system-ui,sans-serif;background:#fbf6ee;color:#2b1a1e;line-height:1.8;overflow-x:hidden}
 :root{--wine:#5c1220;--wine2:#7a1e2e;--gold:#c39a4a}
-.notice{background:var(--wine);color:#f3e2c7;text-align:center;padding:8px 14px;font-size:13px}
+.notice{background:var(--wine);color:#f3e2c7;text-align:center;padding:10px 16px;font-size:14px;font-weight:600;line-height:1.7}
 header{position:sticky;top:0;z-index:50;background:rgba(251,246,238,.96);backdrop-filter:blur(8px);border-bottom:1px solid #ead9bd}
 .bar{max-width:1180px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:12px 18px;gap:12px}
 .logo{display:flex;align-items:center;gap:12px}.mark{width:56px;height:56px;border-radius:50%;object-fit:cover;display:block;border:2px solid var(--gold);background:#f7ecd7;box-shadow:0 4px 14px rgba(90,20,35,.18)}
@@ -20,14 +20,14 @@ nav{display:none;max-width:1180px;margin:auto;padding:0 18px 16px}nav.open{displ
 .slide{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;transition:opacity 1.6s ease}.slide.on{opacity:1}
 .hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(43,8,16,.45),rgba(43,8,16,.74))}
 .hero-in{position:relative;z-index:2;max-width:820px;padding:90px 22px 120px}
-.kicker{color:#e9c87e;font-weight:700}.hero h1{font-size:clamp(38px,8vw,72px);line-height:1.25;font-weight:800;margin:14px 0}.hero h1 span{color:#e9c87e}
+.kicker{color:#e9c87e;font-weight:800;font-size:clamp(16px,4.4vw,19px);line-height:1.7;text-align:center}.hero h1{font-size:clamp(38px,8vw,72px);line-height:1.25;font-weight:800;margin:14px 0}.hero h1 span{color:#e9c87e}
 .hero p{font-size:clamp(16px,2.6vw,20px);max-width:640px;margin:auto}
 .btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:28px}
 .btn{display:inline-block;padding:14px 30px;border-radius:999px;font-weight:800;text-decoration:none;border:1px solid var(--gold);cursor:pointer;font-family:inherit;font-size:16px;text-align:center}
 .gold{background:linear-gradient(135deg,#dcb96a,#b98a35);color:#2b1a05}.ghost{background:rgba(255,255,255,.08);color:#fff}
-.strip{position:absolute;z-index:2;bottom:0;left:0;right:0;padding:14px 84px 14px 18px;border-top:1px solid rgba(233,200,126,.5);background:rgba(43,8,16,.55);font-size:14px;text-align:center}
+.strip{position:absolute;z-index:2;bottom:0;left:0;right:0;padding:14px 20px 16px;border-top:1px solid rgba(233,200,126,.5);background:rgba(43,8,16,.68);font-size:15.5px;font-weight:700;line-height:1.75;text-align:center;display:flex;flex-direction:column;align-items:center;gap:2px}.strip span{display:block;white-space:nowrap}.strip .hours{color:#e9c87e;font-size:15px}
 section{max-width:1180px;margin:auto;padding:76px 18px}.sec-head{text-align:center;max-width:680px;margin:0 auto 40px}
-.sec-head small{color:#9a7a3a;font-weight:800;letter-spacing:2px}.sec-head h2{font-size:clamp(28px,5vw,42px);color:var(--wine);line-height:1.35;margin:8px 0}.rule{width:74px;height:3px;background:var(--gold);margin:14px auto;border-radius:3px}
+.sec-head small{color:#9a7a3a;font-weight:800;font-size:16px}.sec-head h2{font-size:clamp(28px,5vw,42px);color:var(--wine);line-height:1.35;margin:8px 0}.rule{width:74px;height:3px;background:var(--gold);margin:14px auto;border-radius:3px}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
 .card{background:#fff;border:1px solid #efdfc2;border-radius:22px;overflow:hidden;text-align:center;box-shadow:0 14px 34px rgba(92,18,32,.08);display:flex;flex-direction:column}
 .card img{width:100%;height:210px;object-fit:cover;cursor:zoom-in}.card .in{padding:20px;display:flex;flex-direction:column;gap:8px;flex:1}
@@ -45,7 +45,7 @@ footer{background:#2b0810;color:#e8d5ae;text-align:center;padding:44px 18px}
 .wa{position:fixed;left:16px;bottom:16px;z-index:60;width:56px;height:56px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 10px 24px rgba(0,0,0,.25)}
 .wa svg{width:30px;height:30px;fill:#fff}
 .lb{display:none;position:fixed;inset:0;z-index:80;background:rgba(20,4,8,.92);place-items:center;padding:20px}.lb.open{display:grid}.lb img{max-width:96vw;max-height:88vh;border-radius:16px}
-@media(max-width:640px){.strip{font-size:12.5px}.btns .btn{width:min(320px,100%)}}
+@media(max-width:640px){.strip{font-size:14.5px;padding:12px 14px 14px}.strip .hours{font-size:14px}.hero-in{padding-bottom:150px}.btns .btn{width:min(320px,100%)}}@media(max-width:380px){.strip{font-size:13.5px}.strip .hours{font-size:13px}}
 @media(prefers-reduced-motion:reduce){.slide{transition:none}html{scroll-behavior:auto}}
 </style></head><body>
 <div class="notice">عينة تصوّر — موقع تجريبي لحلواني روشيه، والصور توضيحية وتُستبدل بصوركم الحقيقية عند الاتفاق</div>
@@ -62,7 +62,7 @@ footer{background:#2b0810;color:#e8d5ae;text-align:center;padding:44px 18px}
 <h1>هدية تليق بمناسبتك،<br><span>وطعم يليق بذوقك</span></h1>
 <p>بوكسات هدايا وتورت وجاتوه وحلويات شرقية تُجهَّز بعناية، وتطلبها على واتساب بضغطة واحدة — خصوصًا في المواسم والمناسبات.</p>
 <div class="btns"><a class="btn gold" href="#order">اطلب على واتساب</a><a class="btn ghost" href="#cats">شوف التشكيلة</a></div></div>
-<div class="strip">بوكسات هدايا · تورت · جاتوه · شرقي &nbsp;|&nbsp; يوميًا 12 ظهرًا – 2 فجرًا</div></div>
+<div class="strip"><span>بوكسات هدايا · تورت · جاتوه · شرقي</span><span class="hours">يوميًا من 12 ظهرًا حتى 2 فجرًا</span></div></div>
 <section id="cats"><div class="sec-head"><small>تشكيلتنا</small><h2>من البوكس للتورتة، كل مناسبة لها حلوها</h2><div class="rule"></div><p>صور توضيحية للعينة، وتُستبدل بصور منتجات روشيه الحقيقية وأسعارها عند الاتفاق.</p></div>
 <div class="grid" id="grid"></div></section>
 <div class="wide"><section id="box"><div class="sec-head"><small style="color:#e9c87e">بوكس الهدايا</small><h2>بوكس واحد يجمع الجاتوه والشرقي</h2><div class="rule"></div>
@@ -84,7 +84,7 @@ footer{background:#2b0810;color:#e8d5ae;text-align:center;padding:44px 18px}
 <p class="note">العينة تعرض التحقق البشري، وفي النسخة النهائية على استضافتكم تُفعَّل حماية حقيقية ولوحة تحكم لإدارة الأصناف والأسعار والطلبات.</p>
 </form></section>
 <section id="visit"><div class="sec-head"><small>زورنا</small><h2>إخناواي الزلاقة، طنطا</h2><div class="rule"></div>
-<p>يوميًا من 12 ظهرًا حتى 2 فجرًا · واتساب الطلبات: <a href="https://wa.me/201016610345" style="color:var(--wine);font-weight:800">01016610345</a></p></div></section>
+<p style="font-size:18px;font-weight:600;line-height:1.9;text-align:center">يوميًا من 12 ظهرًا حتى 2 فجرًا<br>واتساب الطلبات: <a href="https://wa.me/201016610345" style="color:var(--wine);font-weight:800">01016610345</a></p></div></section>
 <section id="faq"><div class="sec-head"><small>أسئلة شائعة</small><h2>قبل ما تطلب</h2><div class="rule"></div></div>
 <details><summary>إزاي أطلب؟</summary><p>اختر الصنف من الموقع واضغط طلب واتساب، وسيصل طلبك جاهزًا لفريق الطلبات للتأكيد.</p></details>
 <details><summary>فيه دليفري؟</summary><p>الدليفري متاح كما هو معلن، وتُؤكَّد المناطق والمواعيد عند تأكيد الطلب على واتساب.</p></details>
